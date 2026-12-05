@@ -25,4 +25,5 @@ int main() {
     s2->leggi();
     delete p;
     
+    return 0;
 }

@@ -33,4 +33,6 @@ int main() {
     c2 = nullptr;
     delete c3;
     c1 = nullptr;
+    
+    return 0;
 }

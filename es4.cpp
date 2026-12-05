@@ -28,4 +28,6 @@ int main() {
     
     delete c;
     c = nullptr;
+    
+    return 0;
 }

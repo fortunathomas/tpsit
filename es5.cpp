@@ -23,4 +23,6 @@ public:
 int main() {
     auto *c = new Auto("Alfa Romeo Mito", 10);
     delete c;
+    
+    return 0;
 }

@@ -36,4 +36,5 @@ int main() {
     }
     delete[] libreria;
     
+    return 0;
 }

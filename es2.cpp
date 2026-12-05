@@ -33,4 +33,5 @@ int main() {
     std::cout << "Prezzo lordo: " << p2->prezzoLordo << std::endl;
     delete p2;
     
+    return 0;
 }

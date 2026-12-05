@@ -34,4 +34,5 @@ int main() {
         team[i] = nullptr;
     }
     
+    return 0;
 }
