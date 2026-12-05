@@ -1,3 +1,4 @@
+#include <format>
 #include <iostream>
 
 class Libro {
@@ -7,19 +8,31 @@ public:
     Libro() : titolo("") {}
     Libro(std::string t) : titolo(std::move(t)) {}
     
-    ~Libro() { std::cout << "Elimino libro..." << std::endl;}
+    ~Libro() { std::cout << "Elimino libro: " << titolo << std::endl;}
     
     void stampaDati() const {
-        std::cout << "Nome: " << nome << std::endl << "Stipendio: €" << stipendio << std::endl << std::endl;
+        std::cout << "Titolo: " << titolo << std::endl;
     }
     
 };
 
 int main() {
-    int i;
-    std::cout << "Inserisci un numero intero";
-    std::cin >> i;
+    int numeroLibri;
+    std::cout << "Inserisci un numero intero: ";
+    std::cin >> numeroLibri;
     
-    Libro (Libro** libreria = new Libro*[N])
+    Libro** libreria = new Libro*[numeroLibri];
+    for (int i = 0; i < numeroLibri; i++) {
+        libreria[i] = new Libro(std::format("Libro {}", i + 1));
+    }
+    
+    for (int i = 0; i < numeroLibri; i++) {
+        libreria[i]->stampaDati();
+    }
+    
+    for (int i = 0; i < numeroLibri; i++) {
+        delete libreria[i];
+        libreria[i] = nullptr;
+    }
     
 }
