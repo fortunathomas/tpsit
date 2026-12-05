@@ -3,12 +3,12 @@
 int somma(int a, int b) { return a + b; }
 int moltiplica(int a, int b) { return a * b; }
 
-class Calcolatrice {
+class Motore {
     int (*operazione)(int, int);
     
 public:
-    Calcolatrice() : operazione(nullptr) {}
-    ~Calcolatrice() { std::cout << "Elimino calcolatrice..." << std::endl;}
+    Motore() : operazione(nullptr) {}
+    ~Motore() { std::cout << "Elimino calcolatrice..." << std::endl;}
     
     void setOperazione(int (*op)(int, int)) { operazione = op; }
     
@@ -19,7 +19,7 @@ public:
 };
 
 int main() {
-    auto *c = new Calcolatrice();
+    auto *c = new Motore();
     
     c->setOperazione(somma);
     std::cout << "Somma: " << c->eseguiOperazione(1, 2) << std::endl;
