@@ -21,8 +21,8 @@ int main() {
     p = &s1;
     p->leggi();
     
-    p = new Sensore(2);
-    p->leggi();
+    auto s2 = new Sensore(2);
+    s2->leggi();
     delete p;
     
 }
