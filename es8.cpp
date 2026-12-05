@@ -34,5 +34,6 @@ int main() {
         delete libreria[i];
         libreria[i] = nullptr;
     }
+    delete[] libreria;
     
 }
