@@ -1,5 +1,4 @@
 #include <iostream>
-#include <utility>
 
 class Connessione {
 public:
@@ -14,7 +13,7 @@ public:
         std::cout << "[" << ip << "] Elimino connessione..." << std::endl;
     }
     
-    void StatoConnessione() {
+    void StatoConnessione() const {
         std::cout << "Stato connessione: " << ip << " " << port << std::endl;
     }
 };
