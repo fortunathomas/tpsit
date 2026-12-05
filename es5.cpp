@@ -1,18 +1,18 @@
 #include <iostream>
 
-class Dipendente {
+class Motore {
     int cilindrata;
     
 public:
-    Dipendente(int c) : cilindrata(c) { std::cout << "Costruisco motore..." << std::endl; }
+    Motore(int c) : cilindrata(c) { std::cout << "Costruisco motore..." << std::endl; }
     
-    ~Dipendente() { std::cout << "Elimino motore..." << std::endl;}
+    ~Motore() { std::cout << "Elimino motore..." << std::endl;}
     
 };
 
 class Auto {
     std::string modello;
-    Dipendente motore;
+    Motore motore;
     
 public:
     Auto(std::string m, int c) : modello(std::move(m)), motore(c) { std::cout << "Costruisco auto..." << std::endl; }

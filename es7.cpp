@@ -5,8 +5,8 @@ class Dipendente {
     double stipendio;
     
 public:
-    Dipendente() = default;
-    Dipendente(std::string n) : nome(std::move(n)), stipendio(0.0) {}
+    Dipendente() : nome(""), stipendio(0) {}
+    Dipendente(std::string t) : nome(std::move(t)), stipendio(0.0) {}
     Dipendente(std::string n, double s) : nome(std::move(n)), stipendio(s) {}
     Dipendente(double s) : stipendio(s) {}
     

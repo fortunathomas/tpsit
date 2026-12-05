@@ -3,12 +3,12 @@
 int somma(int a, int b) { return a + b; }
 int moltiplica(int a, int b) { return a * b; }
 
-class Dipendente {
+class Calcolatrice {
     int (*operazione)(int, int);
     
 public:
-    Dipendente() : operazione(nullptr) {}
-    ~Dipendente() { std::cout << "Elimino calcolatrice..." << std::endl;}
+    Calcolatrice() : operazione(nullptr) {}
+    ~Calcolatrice() { std::cout << "Elimino calcolatrice..." << std::endl;}
     
     void setOperazione(int (*op)(int, int)) { operazione = op; }
     
@@ -19,7 +19,7 @@ public:
 };
 
 int main() {
-    auto *c = new Dipendente();
+    auto *c = new Calcolatrice();
     
     c->setOperazione(somma);
     std::cout << "Somma: " << c->eseguiOperazione(1, 2) << std::endl;
